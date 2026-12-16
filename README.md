@@ -67,7 +67,7 @@ The rules live in `pq_readiness_check/rules.py` and are covered by tests in `tes
 
 ## Limits (please read)
 
-- This is a **v0.1 prototype**. It has been run on a handful of public domains and has unit tests for parsing and rules. It has no users yet, and no independent review.
+- This is a **v0.1 prototype**. It has been run on a handful of public domains and has unit tests for parsing and rules. It has no users yet, and no independent review. It was written with AI coding assistance and checked by its author; please review it before relying on it.
 - It sees only the public TLS endpoint on one port. It says nothing about VPNs, email, internal systems, stored data, firmware, or software signing.
 - It cannot know what a supplier encrypts or for how long the data must stay secret. That is what the questionnaire is for.
 - Certificates and signatures are classical almost everywhere today. This tool reports them but does not rate them.
