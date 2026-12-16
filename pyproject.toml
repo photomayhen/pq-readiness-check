@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pq-readiness-check"
+version = "0.1.0"
+description = "Open, passive post-quantum readiness check for small organisations and their suppliers (v0.1 prototype)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Oscar Lopez" }]
+dependencies = []
+
+[project.scripts]
+pq-readiness-check = "pq_readiness_check.cli:main"
+
+[tool.setuptools]
+packages = ["pq_readiness_check"]
+
+[tool.setuptools.package-data]
+pq_readiness_check = ["templates/*.md"]
